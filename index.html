@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GridFlow | Agentic Traffic Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>🚦 GridFlow AI Command Center</h1>
+        <p>Status: <span id="system-status">System Active</span></p>
+    </div>
+
+    <div class="city-grid">
+        <div class="sector" id="sector1">
+            <h2>Sector 1</h2>
+            <div class="traffic-light red"></div>
+            <span class="status-text">STOPPED</span>
+        </div>
+
+        <div class="sector" id="sector2">
+            <h2>Sector 2</h2>
+            <div class="traffic-light red"></div>
+            <span class="status-text">STOPPED</span>
+        </div>
+
+        <div class="sector" id="sector3">
+            <h2>Sector 3</h2>
+            <div class="traffic-light red"></div>
+            <span class="status-text">STOPPED</span>
+        </div>
+
+        <div class="sector" id="sector4">
+            <h2>Sector 4</h2>
+            <div class="traffic-light red"></div>
+            <span class="status-text">STOPPED</span>
+        </div>
+    </div>
+
+    <div class="control-panel">
+        <input type="text" id="emergencyInput" placeholder="Describe the emergency (e.g., 'Fire Truck in Sector 1 needs to go to Sector 2')">
+        <button onclick="sendAlert()">🚨 Dispatch Agent</button>
+    </div>
+
+    <div class="agent-log" id="agentLog">
+        > System Ready...
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
